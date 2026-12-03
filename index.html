@@ -13,7 +13,7 @@
       <nav>
         <a href="index.html">Home</a>
         <a href="portfolio.html">Illustrations</a>
-        <a href="about.html">About</a>
+        <a href="about.html">Engineering</a>
       </nav>
     </div>
   </header>
@@ -26,12 +26,12 @@
         <p>I'm an illustrator and a software engineer. I love music, books, coffee, drawing and learning new things.</p>
         <div class="cta-row">
           <a class="button primary" href="portfolio.html">See my illustrations</a>
-          <a class="button secondary" href="about.html">More about me</a>
+          <a class="button secondary" href="about.html">Read my engineering CV</a>
         </div>
       </div>
 
       <div class="hero-art">
-        <video src="1791039515.mp4" poster="hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Portrait video"></video>
+        <video src="1791039515.mp4" poster="hero-poster.jpg" autoplay muted playsinline preload="metadata" aria-label="Portrait video"></video>
       </div>
     </section>
 
@@ -51,6 +51,10 @@
     var show = function () { video.classList.add("is-loaded"); };
     if (video.readyState >= 2) show();
     else video.addEventListener("loadeddata", show, { once: true });
+    var PAUSE_AT = 10;
+    video.addEventListener("timeupdate", function () {
+      if (video.currentTime >= PAUSE_AT) video.pause();
+    });
   })();
 </script>
 </body>
