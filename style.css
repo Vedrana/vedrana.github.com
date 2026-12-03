@@ -176,6 +176,14 @@ h1 {
   margin-top: 2.5rem;
 }
 
+.portfolio-featured {
+  margin-top: 2.5rem;
+}
+
+.portfolio-featured + .portfolio-grid {
+  margin-top: 0;
+}
+
 .portfolio-card {
   display: inline-block;
   width: 100%;
