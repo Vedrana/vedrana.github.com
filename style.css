@@ -140,6 +140,10 @@ h1 {
   padding-top: 1.5rem;
 }
 
+.meta p {
+  margin: 0 0 0.4rem;
+}
+
 @media (max-width: 760px) {
   .nav {
     flex-direction: column;
