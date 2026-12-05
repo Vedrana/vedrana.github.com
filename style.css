@@ -47,6 +47,18 @@ a {
   letter-spacing: 0.18em;
   text-transform: uppercase;
   font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
+.brand .logo {
+  height: 46px;
+  width: auto;
+  display: block;
+}
+
+@media (max-width: 560px) {
+  .brand .logo { height: 36px; }
 }
 
 nav {
@@ -73,6 +85,7 @@ main {
   grid-template-columns: 1.2fr 0.8fr;
   gap: 2.5rem;
   align-items: center;
+  margin-top: clamp(2rem, 6vw, 4.5rem);
 }
 
 h1 {
@@ -148,7 +161,8 @@ h1 {
   .nav {
     flex-direction: column;
     justify-content: center;
-    padding: 1rem 0;
+    gap: 1rem;
+    padding: 1.25rem 0;
   }
 
   .hero {
